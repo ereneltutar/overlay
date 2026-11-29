@@ -1,6 +1,6 @@
 {
   "starting_bankroll": 1000.0,
-  "bankroll": 1254.09,
+  "bankroll": 1243.61,
   "bankroll_history": [
     {
       "date": "2026-10-26",
@@ -140,7 +140,7 @@
     },
     {
       "date": "2026-11-29",
-      "bankroll": 1254.09
+      "bankroll": 1243.61
     }
   ],
   "bets": [
@@ -3373,9 +3373,9 @@
       "edge_pct_at_placement": 8.51,
       "predicted_win_prob": 0.5676,
       "stake_usd": 26.92,
-      "status": "open",
-      "resolved_at": null,
-      "pnl_usd": null,
+      "status": "lost",
+      "resolved_at": "2026-11-29T11:13:12.108844+00:00",
+      "pnl_usd": -26.92,
       "fact_check": null
     },
     {
@@ -3725,9 +3725,9 @@
       "edge_pct_at_placement": 8.39,
       "predicted_win_prob": 0.5664,
       "stake_usd": 19.7,
-      "status": "open",
-      "resolved_at": null,
-      "pnl_usd": null,
+      "status": "lost",
+      "resolved_at": "2026-11-29T11:13:12.108844+00:00",
+      "pnl_usd": -19.7,
       "fact_check": null
     },
     {
@@ -3747,9 +3747,9 @@
       "edge_pct_at_placement": 8.39,
       "predicted_win_prob": 0.5664,
       "stake_usd": 19.21,
-      "status": "open",
-      "resolved_at": null,
-      "pnl_usd": null,
+      "status": "won",
+      "resolved_at": "2026-11-29T11:13:12.108844+00:00",
+      "pnl_usd": 20.6,
       "fact_check": null
     },
     {
@@ -4319,9 +4319,9 @@
       "edge_pct_at_placement": 9.4,
       "predicted_win_prob": 0.5664,
       "stake_usd": 21.35,
-      "status": "open",
-      "resolved_at": null,
-      "pnl_usd": null,
+      "status": "lost",
+      "resolved_at": "2026-11-29T11:13:12.108844+00:00",
+      "pnl_usd": -21.35,
       "fact_check": null
     },
     {
@@ -4363,9 +4363,9 @@
       "edge_pct_at_placement": 9.4,
       "predicted_win_prob": 0.5664,
       "stake_usd": 26.44,
-      "status": "open",
-      "resolved_at": null,
-      "pnl_usd": null,
+      "status": "won",
+      "resolved_at": "2026-11-29T11:13:12.108844+00:00",
+      "pnl_usd": 29.53,
       "fact_check": null
     },
     {
@@ -4407,9 +4407,9 @@
       "edge_pct_at_placement": 9.4,
       "predicted_win_prob": 0.5664,
       "stake_usd": 25.14,
-      "status": "open",
-      "resolved_at": null,
-      "pnl_usd": null,
+      "status": "lost",
+      "resolved_at": "2026-11-29T11:13:12.108844+00:00",
+      "pnl_usd": -25.14,
       "fact_check": null
     },
     {
@@ -4429,9 +4429,9 @@
       "edge_pct_at_placement": 9.4,
       "predicted_win_prob": 0.5664,
       "stake_usd": 24.51,
-      "status": "open",
-      "resolved_at": null,
-      "pnl_usd": null,
+      "status": "won",
+      "resolved_at": "2026-11-29T11:13:12.108844+00:00",
+      "pnl_usd": 27.37,
       "fact_check": null
     },
     {
@@ -4473,9 +4473,9 @@
       "edge_pct_at_placement": 9.4,
       "predicted_win_prob": 0.5664,
       "stake_usd": 23.3,
-      "status": "open",
-      "resolved_at": null,
-      "pnl_usd": null,
+      "status": "won",
+      "resolved_at": "2026-11-29T11:13:12.108844+00:00",
+      "pnl_usd": 26.02,
       "fact_check": null
     },
     {
@@ -4517,6 +4517,292 @@
       "edge_pct_at_placement": 8.39,
       "predicted_win_prob": 0.5664,
       "stake_usd": 20.89,
+      "status": "lost",
+      "resolved_at": "2026-11-29T11:13:12.108844+00:00",
+      "pnl_usd": -20.89,
+      "fact_check": null
+    },
+    {
+      "bet_id": "calibration:epl-cry-hul-2026-11-29:7228836",
+      "tag": "calibration",
+      "market_question": "Will Hull City AFC win on 2026-11-29?",
+      "slug": "epl-cry-hul-2026-11-29",
+      "url": "https://polymarket.com/event/epl-cry-hul-2026-11-29",
+      "placed_at": "2026-11-29T11:13:12.108844+00:00",
+      "deadline": "2026-11-29T13:37:12.108844+00:00",
+      "market_ids": [
+        "7228836"
+      ],
+      "recommended_side": "NO",
+      "side_label": "No",
+      "entry_cost": 0.7691,
+      "edge_pct_at_placement": 7.01,
+      "predicted_win_prob": 0.8392,
+      "stake_usd": 28.21,
+      "status": "open",
+      "resolved_at": null,
+      "pnl_usd": null,
+      "fact_check": null
+    },
+    {
+      "bet_id": "calibration:nfl-nyj-mia-2026-11-29:6937974",
+      "tag": "calibration",
+      "market_question": "Spread: Jets (-4.5)",
+      "slug": "nfl-nyj-mia-2026-11-29",
+      "url": "https://polymarket.com/event/nfl-nyj-mia-2026-11-29",
+      "placed_at": "2026-11-29T11:13:12.108844+00:00",
+      "deadline": "2026-11-29T18:25:12.108844+00:00",
+      "market_ids": [
+        "6937974"
+      ],
+      "recommended_side": "NO",
+      "side_label": "Dolphins",
+      "entry_cost": 0.4724,
+      "edge_pct_at_placement": 9.4,
+      "predicted_win_prob": 0.5664,
+      "stake_usd": 27.5,
+      "status": "open",
+      "resolved_at": null,
+      "pnl_usd": null,
+      "fact_check": null
+    },
+    {
+      "bet_id": "calibration:bun-hof-aug-2026-11-29:7232915",
+      "tag": "calibration",
+      "market_question": "Will TSG 1899 Hoffenheim win on 2026-11-29?",
+      "slug": "bun-hof-aug-2026-11-29",
+      "url": "https://polymarket.com/event/bun-hof-aug-2026-11-29",
+      "placed_at": "2026-11-29T11:13:12.108844+00:00",
+      "deadline": "2026-11-29T16:01:12.108844+00:00",
+      "market_ids": [
+        "7232915"
+      ],
+      "recommended_side": "NO",
+      "side_label": "No",
+      "entry_cost": 0.4724,
+      "edge_pct_at_placement": 9.4,
+      "predicted_win_prob": 0.5664,
+      "stake_usd": 26.81,
+      "status": "open",
+      "resolved_at": null,
+      "pnl_usd": null,
+      "fact_check": null
+    },
+    {
+      "bet_id": "calibration:gre1-atr-pan-2026-11-29-more-markets:7275945",
+      "tag": "calibration",
+      "market_question": "Atromitos Athinon vs. Panathinaikos Athens: O/U 2.5",
+      "slug": "gre1-atr-pan-2026-11-29-more-markets",
+      "url": "https://polymarket.com/event/gre1-atr-pan-2026-11-29-more-markets",
+      "placed_at": "2026-11-29T11:13:12.108844+00:00",
+      "deadline": "2026-11-29T16:01:12.108844+00:00",
+      "market_ids": [
+        "7275945"
+      ],
+      "recommended_side": "NO",
+      "side_label": "Under",
+      "entry_cost": 0.4724,
+      "edge_pct_at_placement": 9.4,
+      "predicted_win_prob": 0.5664,
+      "stake_usd": 26.14,
+      "status": "open",
+      "resolved_at": null,
+      "pnl_usd": null,
+      "fact_check": null
+    },
+    {
+      "bet_id": "calibration:bra-cor-fla-2026-11-29-more-markets:7369102",
+      "tag": "calibration",
+      "market_question": "Coritiba FBC vs. CR Flamengo: O/U 2.5",
+      "slug": "bra-cor-fla-2026-11-29-more-markets",
+      "url": "https://polymarket.com/event/bra-cor-fla-2026-11-29-more-markets",
+      "placed_at": "2026-11-29T11:13:12.108844+00:00",
+      "deadline": "2026-11-29T18:25:12.108844+00:00",
+      "market_ids": [
+        "7369102"
+      ],
+      "recommended_side": "NO",
+      "side_label": "Under",
+      "entry_cost": 0.4724,
+      "edge_pct_at_placement": 9.4,
+      "predicted_win_prob": 0.5664,
+      "stake_usd": 25.49,
+      "status": "open",
+      "resolved_at": null,
+      "pnl_usd": null,
+      "fact_check": null
+    },
+    {
+      "bet_id": "calibration:nfl-nyj-mia-2026-11-29:6937975",
+      "tag": "calibration",
+      "market_question": "Spread: Jets (-5.5)",
+      "slug": "nfl-nyj-mia-2026-11-29",
+      "url": "https://polymarket.com/event/nfl-nyj-mia-2026-11-29",
+      "placed_at": "2026-11-29T11:13:12.108844+00:00",
+      "deadline": "2026-11-29T18:25:12.108844+00:00",
+      "market_ids": [
+        "6937975"
+      ],
+      "recommended_side": "NO",
+      "side_label": "Dolphins",
+      "entry_cost": 0.4825,
+      "edge_pct_at_placement": 8.39,
+      "predicted_win_prob": 0.5664,
+      "stake_usd": 24.85,
+      "status": "open",
+      "resolved_at": null,
+      "pnl_usd": null,
+      "fact_check": null
+    },
+    {
+      "bet_id": "calibration:sea-rom-mon-2026-11-29-more-markets:7234602",
+      "tag": "calibration",
+      "market_question": "AS Roma vs. AC Monza: O/U 3.5",
+      "slug": "sea-rom-mon-2026-11-29-more-markets",
+      "url": "https://polymarket.com/event/sea-rom-mon-2026-11-29-more-markets",
+      "placed_at": "2026-11-29T11:13:12.108844+00:00",
+      "deadline": "2026-11-29T16:01:12.108844+00:00",
+      "market_ids": [
+        "7234602"
+      ],
+      "recommended_side": "NO",
+      "side_label": "Under",
+      "entry_cost": 0.4825,
+      "edge_pct_at_placement": 8.39,
+      "predicted_win_prob": 0.5664,
+      "stake_usd": 24.23,
+      "status": "open",
+      "resolved_at": null,
+      "pnl_usd": null,
+      "fact_check": null
+    },
+    {
+      "bet_id": "calibration:cze1-zbr-fvp-2026-11-29-more-markets:7369972",
+      "tag": "calibration",
+      "market_question": "FC Zbrojovka Brno vs. FC Viktoria Plzeň: O/U 2.5",
+      "slug": "cze1-zbr-fvp-2026-11-29-more-markets",
+      "url": "https://polymarket.com/event/cze1-zbr-fvp-2026-11-29-more-markets",
+      "placed_at": "2026-11-29T11:13:12.108844+00:00",
+      "deadline": "2026-11-29T13:37:12.108844+00:00",
+      "market_ids": [
+        "7369972"
+      ],
+      "recommended_side": "NO",
+      "side_label": "Under",
+      "entry_cost": 0.4825,
+      "edge_pct_at_placement": 8.39,
+      "predicted_win_prob": 0.5664,
+      "stake_usd": 23.63,
+      "status": "open",
+      "resolved_at": null,
+      "pnl_usd": null,
+      "fact_check": null
+    },
+    {
+      "bet_id": "calibration:cze1-fkj-fkp-2026-11-29-more-markets:7370009",
+      "tag": "calibration",
+      "market_question": "FK Jablonec vs. FK Pardubice: O/U 2.5",
+      "slug": "cze1-fkj-fkp-2026-11-29-more-markets",
+      "url": "https://polymarket.com/event/cze1-fkj-fkp-2026-11-29-more-markets",
+      "placed_at": "2026-11-29T11:13:12.108844+00:00",
+      "deadline": "2026-11-29T13:37:12.108844+00:00",
+      "market_ids": [
+        "7370009"
+      ],
+      "recommended_side": "NO",
+      "side_label": "Under",
+      "entry_cost": 0.4825,
+      "edge_pct_at_placement": 8.39,
+      "predicted_win_prob": 0.5664,
+      "stake_usd": 23.04,
+      "status": "open",
+      "resolved_at": null,
+      "pnl_usd": null,
+      "fact_check": null
+    },
+    {
+      "bet_id": "calibration:cs2-fut-ast10-2026-11-29:7422662",
+      "tag": "calibration",
+      "market_question": "Map Handicap: FUT (-1.5) vs Astralis (+1.5)",
+      "slug": "cs2-fut-ast10-2026-11-29",
+      "url": "https://polymarket.com/event/cs2-fut-ast10-2026-11-29",
+      "placed_at": "2026-11-29T11:13:12.108844+00:00",
+      "deadline": "2026-11-29T16:01:12.108844+00:00",
+      "market_ids": [
+        "7422662"
+      ],
+      "recommended_side": "NO",
+      "side_label": "Astralis",
+      "entry_cost": 0.4825,
+      "edge_pct_at_placement": 8.39,
+      "predicted_win_prob": 0.5664,
+      "stake_usd": 22.46,
+      "status": "open",
+      "resolved_at": null,
+      "pnl_usd": null,
+      "fact_check": null
+    },
+    {
+      "bet_id": "calibration:itf-yaneva1-lamens1-2026-11-29:7423875",
+      "tag": "calibration",
+      "market_question": "W75 Trnava: Elizara Yaneva vs Suzan Lamens",
+      "slug": "itf-yaneva1-lamens1-2026-11-29",
+      "url": "https://polymarket.com/event/itf-yaneva1-lamens1-2026-11-29",
+      "placed_at": "2026-11-29T11:13:12.108844+00:00",
+      "deadline": "2026-12-06T08:49:12.108844+00:00",
+      "market_ids": [
+        "7423875"
+      ],
+      "recommended_side": "NO",
+      "side_label": "Suzan Lamens",
+      "entry_cost": 0.4825,
+      "edge_pct_at_placement": 8.39,
+      "predicted_win_prob": 0.5664,
+      "stake_usd": 21.9,
+      "status": "open",
+      "resolved_at": null,
+      "pnl_usd": null,
+      "fact_check": null
+    },
+    {
+      "bet_id": "calibration:cbb-oral-creigh-2026-12-01:7110376",
+      "tag": "calibration",
+      "market_question": "Oral Roberts Golden Eagles vs. Creighton Bluejays",
+      "slug": "cbb-oral-creigh-2026-12-01",
+      "url": "https://polymarket.com/event/cbb-oral-creigh-2026-12-01",
+      "placed_at": "2026-11-29T11:13:12.108844+00:00",
+      "deadline": "2026-12-02T01:37:12.108844+00:00",
+      "market_ids": [
+        "7110376"
+      ],
+      "recommended_side": "NO",
+      "side_label": "Creighton Bluejays",
+      "entry_cost": 0.5135,
+      "edge_pct_at_placement": 7.88,
+      "predicted_win_prob": 0.5923,
+      "stake_usd": 21.35,
+      "status": "open",
+      "resolved_at": null,
+      "pnl_usd": null,
+      "fact_check": null
+    },
+    {
+      "bet_id": "calibration:nba-bos-sas-2026-11-29:7429583",
+      "tag": "calibration",
+      "market_question": "Spread: Spurs (-4.5)",
+      "slug": "nba-bos-sas-2026-11-29",
+      "url": "https://polymarket.com/event/nba-bos-sas-2026-11-29",
+      "placed_at": "2026-11-29T11:13:12.108844+00:00",
+      "deadline": "2026-11-29T20:49:12.108844+00:00",
+      "market_ids": [
+        "7429583"
+      ],
+      "recommended_side": "NO",
+      "side_label": "Celtics",
+      "entry_cost": 0.4925,
+      "edge_pct_at_placement": 7.39,
+      "predicted_win_prob": 0.5664,
+      "stake_usd": 20.82,
       "status": "open",
       "resolved_at": null,
       "pnl_usd": null,

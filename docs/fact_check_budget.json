@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-28T11:05:29.361237+00:00",
+  "generated_at": "2026-11-29T11:13:23.773069+00:00",
   "pricing_reference": {
     "input_token_cost_per_million_usd": 2.0,
     "output_token_cost_per_million_usd": 10.0,
     "web_search_cost_per_search_usd": 0.01
   },
   "today": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "calls": 0,
     "vetoes": 0,
     "errors": 0,
