@@ -1,6 +1,6 @@
 {
   "starting_bankroll": 1000.0,
-  "bankroll": 1217.83,
+  "bankroll": 1225.1,
   "bankroll_history": [
     {
       "date": "2026-10-26",
@@ -140,7 +140,7 @@
     },
     {
       "date": "2026-11-29",
-      "bankroll": 1217.83
+      "bankroll": 1225.1
     }
   ],
   "bets": [
@@ -4209,9 +4209,9 @@
       "edge_pct_at_placement": 7.01,
       "predicted_win_prob": 0.8392,
       "stake_usd": 24.23,
-      "status": "open",
-      "resolved_at": null,
-      "pnl_usd": null,
+      "status": "won",
+      "resolved_at": "2026-11-29T22:43:30.568683+00:00",
+      "pnl_usd": 7.27,
       "fact_check": null
     },
     {
