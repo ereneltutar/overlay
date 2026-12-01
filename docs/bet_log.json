@@ -1,6 +1,6 @@
 {
   "starting_bankroll": 1000.0,
-  "bankroll": 1125.95,
+  "bankroll": 1068.25,
   "bankroll_history": [
     {
       "date": "2026-10-26",
@@ -148,7 +148,7 @@
     },
     {
       "date": "2026-12-01",
-      "bankroll": 1125.95
+      "bankroll": 1068.25
     }
   ],
   "bets": [
@@ -4833,9 +4833,9 @@
       "edge_pct_at_placement": 6.52,
       "predicted_win_prob": 0.8829,
       "stake_usd": 27.07,
-      "status": "open",
-      "resolved_at": null,
-      "pnl_usd": null,
+      "status": "won",
+      "resolved_at": "2026-12-01T20:06:20.430126+00:00",
+      "pnl_usd": 6.04,
       "fact_check": null
     },
     {
@@ -4877,9 +4877,9 @@
       "edge_pct_at_placement": 6.03,
       "predicted_win_prob": 0.8392,
       "stake_usd": 25.73,
-      "status": "open",
-      "resolved_at": null,
-      "pnl_usd": null,
+      "status": "won",
+      "resolved_at": "2026-12-01T20:06:20.430126+00:00",
+      "pnl_usd": 7.3,
       "fact_check": null
     },
     {
@@ -4921,9 +4921,9 @@
       "edge_pct_at_placement": 8.39,
       "predicted_win_prob": 0.5664,
       "stake_usd": 24.46,
-      "status": "open",
-      "resolved_at": null,
-      "pnl_usd": null,
+      "status": "lost",
+      "resolved_at": "2026-12-01T20:06:20.430126+00:00",
+      "pnl_usd": -24.46,
       "fact_check": null
     },
     {
@@ -4965,9 +4965,9 @@
       "edge_pct_at_placement": 6.98,
       "predicted_win_prob": 0.5923,
       "stake_usd": 23.25,
-      "status": "open",
-      "resolved_at": null,
-      "pnl_usd": null,
+      "status": "lost",
+      "resolved_at": "2026-12-01T20:06:20.430126+00:00",
+      "pnl_usd": -23.25,
       "fact_check": null
     },
     {
@@ -5009,9 +5009,9 @@
       "edge_pct_at_placement": 6.98,
       "predicted_win_prob": 0.5923,
       "stake_usd": 22.1,
-      "status": "open",
-      "resolved_at": null,
-      "pnl_usd": null,
+      "status": "lost",
+      "resolved_at": "2026-12-01T20:06:20.430126+00:00",
+      "pnl_usd": -22.1,
       "fact_check": null
     },
     {
@@ -5053,9 +5053,9 @@
       "edge_pct_at_placement": 7.39,
       "predicted_win_prob": 0.5664,
       "stake_usd": 21.01,
-      "status": "open",
-      "resolved_at": null,
-      "pnl_usd": null,
+      "status": "lost",
+      "resolved_at": "2026-12-01T20:06:20.430126+00:00",
+      "pnl_usd": -21.01,
       "fact_check": null
     },
     {
@@ -5097,9 +5097,9 @@
       "edge_pct_at_placement": 6.39,
       "predicted_win_prob": 0.5664,
       "stake_usd": 19.98,
-      "status": "open",
-      "resolved_at": null,
-      "pnl_usd": null,
+      "status": "won",
+      "resolved_at": "2026-12-01T20:06:20.430126+00:00",
+      "pnl_usd": 19.78,
       "fact_check": null
     },
     {
@@ -5141,6 +5141,182 @@
       "edge_pct_at_placement": 5.98,
       "predicted_win_prob": 0.5923,
       "stake_usd": 18.99,
+      "status": "open",
+      "resolved_at": null,
+      "pnl_usd": null,
+      "fact_check": null
+    },
+    {
+      "bet_id": "calibration:nhl-las-lak-2026-12-01:6680960",
+      "tag": "calibration",
+      "market_question": "Golden Knights vs. Kings",
+      "slug": "nhl-las-lak-2026-12-01",
+      "url": "https://polymarket.com/event/nhl-las-lak-2026-12-01",
+      "placed_at": "2026-12-01T20:06:20.430126+00:00",
+      "deadline": "2026-12-02T03:18:20.430126+00:00",
+      "market_ids": [
+        "6680960"
+      ],
+      "recommended_side": "NO",
+      "side_label": "Kings",
+      "entry_cost": 0.4724,
+      "edge_pct_at_placement": 9.47,
+      "predicted_win_prob": 0.5671,
+      "stake_usd": 21.16,
+      "status": "open",
+      "resolved_at": null,
+      "pnl_usd": null,
+      "fact_check": null
+    },
+    {
+      "bet_id": "calibration:nba-ind-cle-2026-12-01:7490741",
+      "tag": "calibration",
+      "market_question": "Pacers vs. Cavaliers: O/U 237.5",
+      "slug": "nba-ind-cle-2026-12-01",
+      "url": "https://polymarket.com/event/nba-ind-cle-2026-12-01",
+      "placed_at": "2026-12-01T20:06:20.430126+00:00",
+      "deadline": "2026-12-02T00:54:20.430126+00:00",
+      "market_ids": [
+        "7490741"
+      ],
+      "recommended_side": "NO",
+      "side_label": "Under",
+      "entry_cost": 0.4724,
+      "edge_pct_at_placement": 9.47,
+      "predicted_win_prob": 0.5671,
+      "stake_usd": 20.63,
+      "status": "open",
+      "resolved_at": null,
+      "pnl_usd": null,
+      "fact_check": null
+    },
+    {
+      "bet_id": "calibration:nba-atl-mia-2026-12-01:7480941",
+      "tag": "calibration",
+      "market_question": "Hawks vs. Heat: O/U 233.5",
+      "slug": "nba-atl-mia-2026-12-01",
+      "url": "https://polymarket.com/event/nba-atl-mia-2026-12-01",
+      "placed_at": "2026-12-01T20:06:20.430126+00:00",
+      "deadline": "2026-12-02T00:54:20.430126+00:00",
+      "market_ids": [
+        "7480941"
+      ],
+      "recommended_side": "NO",
+      "side_label": "Under",
+      "entry_cost": 0.4724,
+      "edge_pct_at_placement": 9.47,
+      "predicted_win_prob": 0.5671,
+      "stake_usd": 20.12,
+      "status": "open",
+      "resolved_at": null,
+      "pnl_usd": null,
+      "fact_check": null
+    },
+    {
+      "bet_id": "calibration:nba-nyk-chi-2026-12-01:7480887",
+      "tag": "calibration",
+      "market_question": "Spread: Knicks (-7.5)",
+      "slug": "nba-nyk-chi-2026-12-01",
+      "url": "https://polymarket.com/event/nba-nyk-chi-2026-12-01",
+      "placed_at": "2026-12-01T20:06:20.430126+00:00",
+      "deadline": "2026-12-02T00:54:20.430126+00:00",
+      "market_ids": [
+        "7480887"
+      ],
+      "recommended_side": "NO",
+      "side_label": "Bulls",
+      "entry_cost": 0.4724,
+      "edge_pct_at_placement": 9.47,
+      "predicted_win_prob": 0.5671,
+      "stake_usd": 19.61,
+      "status": "open",
+      "resolved_at": null,
+      "pnl_usd": null,
+      "fact_check": null
+    },
+    {
+      "bet_id": "calibration:nba-tor-hou-2026-12-01:7487142",
+      "tag": "calibration",
+      "market_question": "Spread: Rockets (-5.5)",
+      "slug": "nba-tor-hou-2026-12-01",
+      "url": "https://polymarket.com/event/nba-tor-hou-2026-12-01",
+      "placed_at": "2026-12-01T20:06:20.430126+00:00",
+      "deadline": "2026-12-02T00:54:20.430126+00:00",
+      "market_ids": [
+        "7487142"
+      ],
+      "recommended_side": "NO",
+      "side_label": "Raptors",
+      "entry_cost": 0.4825,
+      "edge_pct_at_placement": 8.46,
+      "predicted_win_prob": 0.5671,
+      "stake_usd": 19.12,
+      "status": "open",
+      "resolved_at": null,
+      "pnl_usd": null,
+      "fact_check": null
+    },
+    {
+      "bet_id": "calibration:nba-tor-hou-2026-12-01:7487184",
+      "tag": "calibration",
+      "market_question": "Raptors vs. Rockets: O/U 213.5",
+      "slug": "nba-tor-hou-2026-12-01",
+      "url": "https://polymarket.com/event/nba-tor-hou-2026-12-01",
+      "placed_at": "2026-12-01T20:06:20.430126+00:00",
+      "deadline": "2026-12-02T00:54:20.430126+00:00",
+      "market_ids": [
+        "7487184"
+      ],
+      "recommended_side": "NO",
+      "side_label": "Under",
+      "entry_cost": 0.4825,
+      "edge_pct_at_placement": 8.46,
+      "predicted_win_prob": 0.5671,
+      "stake_usd": 18.65,
+      "status": "open",
+      "resolved_at": null,
+      "pnl_usd": null,
+      "fact_check": null
+    },
+    {
+      "bet_id": "calibration:nba-lac-phx-2026-12-01:7480903",
+      "tag": "calibration",
+      "market_question": "Clippers vs. Suns: O/U 221.5",
+      "slug": "nba-lac-phx-2026-12-01",
+      "url": "https://polymarket.com/event/nba-lac-phx-2026-12-01",
+      "placed_at": "2026-12-01T20:06:20.430126+00:00",
+      "deadline": "2026-12-02T00:54:20.430126+00:00",
+      "market_ids": [
+        "7480903"
+      ],
+      "recommended_side": "NO",
+      "side_label": "Under",
+      "entry_cost": 0.4825,
+      "edge_pct_at_placement": 8.46,
+      "predicted_win_prob": 0.5671,
+      "stake_usd": 18.18,
+      "status": "open",
+      "resolved_at": null,
+      "pnl_usd": null,
+      "fact_check": null
+    },
+    {
+      "bet_id": "calibration:nba-uta-gsw-2026-12-01:7483150",
+      "tag": "calibration",
+      "market_question": "Jazz vs. Warriors: O/U 215.5",
+      "slug": "nba-uta-gsw-2026-12-01",
+      "url": "https://polymarket.com/event/nba-uta-gsw-2026-12-01",
+      "placed_at": "2026-12-01T20:06:20.430126+00:00",
+      "deadline": "2026-12-02T03:18:20.430126+00:00",
+      "market_ids": [
+        "7483150"
+      ],
+      "recommended_side": "NO",
+      "side_label": "Under",
+      "entry_cost": 0.4825,
+      "edge_pct_at_placement": 8.46,
+      "predicted_win_prob": 0.5671,
+      "stake_usd": 14.66,
       "status": "open",
       "resolved_at": null,
       "pnl_usd": null,

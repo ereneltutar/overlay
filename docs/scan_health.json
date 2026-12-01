@@ -1,13 +1,6 @@
 {
   "history": [
     {
-      "date": "2026-09-02",
-      "scanned_events": 22441,
-      "opportunities": 0,
-      "calibration_signals": 20,
-      "mispricing_signals": 20
-    },
-    {
       "date": "2026-09-03",
       "scanned_events": 22904,
       "opportunities": 0,
@@ -626,6 +619,13 @@
     {
       "date": "2026-11-30",
       "scanned_events": 16143,
+      "opportunities": 0,
+      "calibration_signals": 20,
+      "mispricing_signals": 0
+    },
+    {
+      "date": "2026-12-01",
+      "scanned_events": 17083,
       "opportunities": 0,
       "calibration_signals": 20,
       "mispricing_signals": 0
