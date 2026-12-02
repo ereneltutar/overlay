@@ -1,6 +1,6 @@
 {
   "starting_bankroll": 1000.0,
-  "bankroll": 1068.25,
+  "bankroll": 1165.99,
   "bankroll_history": [
     {
       "date": "2026-10-26",
@@ -149,6 +149,10 @@
     {
       "date": "2026-12-01",
       "bankroll": 1068.25
+    },
+    {
+      "date": "2026-12-02",
+      "bankroll": 1165.99
     }
   ],
   "bets": [
@@ -4789,9 +4793,9 @@
       "edge_pct_at_placement": 7.88,
       "predicted_win_prob": 0.5923,
       "stake_usd": 21.35,
-      "status": "open",
-      "resolved_at": null,
-      "pnl_usd": null,
+      "status": "void",
+      "resolved_at": "2026-12-02T21:41:43.563696+00:00",
+      "pnl_usd": 0.0,
       "fact_check": null
     },
     {
@@ -5163,9 +5167,9 @@
       "edge_pct_at_placement": 9.47,
       "predicted_win_prob": 0.5671,
       "stake_usd": 21.16,
-      "status": "open",
-      "resolved_at": null,
-      "pnl_usd": null,
+      "status": "won",
+      "resolved_at": "2026-12-02T21:41:43.563696+00:00",
+      "pnl_usd": 23.63,
       "fact_check": null
     },
     {
@@ -5185,9 +5189,9 @@
       "edge_pct_at_placement": 9.47,
       "predicted_win_prob": 0.5671,
       "stake_usd": 20.63,
-      "status": "open",
-      "resolved_at": null,
-      "pnl_usd": null,
+      "status": "won",
+      "resolved_at": "2026-12-02T21:41:43.563696+00:00",
+      "pnl_usd": 23.04,
       "fact_check": null
     },
     {
@@ -5207,9 +5211,9 @@
       "edge_pct_at_placement": 9.47,
       "predicted_win_prob": 0.5671,
       "stake_usd": 20.12,
-      "status": "open",
-      "resolved_at": null,
-      "pnl_usd": null,
+      "status": "won",
+      "resolved_at": "2026-12-02T21:41:43.563696+00:00",
+      "pnl_usd": 22.47,
       "fact_check": null
     },
     {
@@ -5229,9 +5233,9 @@
       "edge_pct_at_placement": 9.47,
       "predicted_win_prob": 0.5671,
       "stake_usd": 19.61,
-      "status": "open",
-      "resolved_at": null,
-      "pnl_usd": null,
+      "status": "won",
+      "resolved_at": "2026-12-02T21:41:43.563696+00:00",
+      "pnl_usd": 21.9,
       "fact_check": null
     },
     {
@@ -5251,9 +5255,9 @@
       "edge_pct_at_placement": 8.46,
       "predicted_win_prob": 0.5671,
       "stake_usd": 19.12,
-      "status": "open",
-      "resolved_at": null,
-      "pnl_usd": null,
+      "status": "won",
+      "resolved_at": "2026-12-02T21:41:43.563696+00:00",
+      "pnl_usd": 20.51,
       "fact_check": null
     },
     {
@@ -5273,9 +5277,9 @@
       "edge_pct_at_placement": 8.46,
       "predicted_win_prob": 0.5671,
       "stake_usd": 18.65,
-      "status": "open",
-      "resolved_at": null,
-      "pnl_usd": null,
+      "status": "lost",
+      "resolved_at": "2026-12-02T21:41:43.563696+00:00",
+      "pnl_usd": -18.65,
       "fact_check": null
     },
     {
@@ -5295,9 +5299,9 @@
       "edge_pct_at_placement": 8.46,
       "predicted_win_prob": 0.5671,
       "stake_usd": 18.18,
-      "status": "open",
-      "resolved_at": null,
-      "pnl_usd": null,
+      "status": "won",
+      "resolved_at": "2026-12-02T21:41:43.563696+00:00",
+      "pnl_usd": 19.5,
       "fact_check": null
     },
     {
@@ -5317,9 +5321,9 @@
       "edge_pct_at_placement": 8.46,
       "predicted_win_prob": 0.5671,
       "stake_usd": 14.66,
-      "status": "open",
-      "resolved_at": null,
-      "pnl_usd": null,
+      "status": "lost",
+      "resolved_at": "2026-12-02T21:41:43.563696+00:00",
+      "pnl_usd": -14.66,
       "fact_check": null
     }
   ]
