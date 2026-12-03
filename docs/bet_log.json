@@ -153,6 +153,10 @@
     {
       "date": "2026-12-02",
       "bankroll": 1165.99
+    },
+    {
+      "date": "2026-12-03",
+      "bankroll": 1165.99
     }
   ],
   "bets": [
@@ -5324,6 +5328,226 @@
       "status": "lost",
       "resolved_at": "2026-12-02T21:41:43.563696+00:00",
       "pnl_usd": -14.66,
+      "fact_check": null
+    },
+    {
+      "bet_id": "calibration:nfl-kc-la-2026-12-04:7166321",
+      "tag": "calibration",
+      "market_question": "Chiefs vs. Rams",
+      "slug": "nfl-kc-la-2026-12-04",
+      "url": "https://polymarket.com/event/nfl-kc-la-2026-12-04",
+      "placed_at": "2026-12-03T01:16:39.607558+00:00",
+      "deadline": "2026-12-04T01:16:39.607558+00:00",
+      "market_ids": [
+        "7166321"
+      ],
+      "recommended_side": "NO",
+      "side_label": "Rams",
+      "entry_cost": 0.4724,
+      "edge_pct_at_placement": 9.47,
+      "predicted_win_prob": 0.5671,
+      "stake_usd": 24.14,
+      "status": "open",
+      "resolved_at": null,
+      "pnl_usd": null,
+      "fact_check": null
+    },
+    {
+      "bet_id": "calibration:nfl-kc-la-2026-12-04:7314285",
+      "tag": "calibration",
+      "market_question": "Spread: Chiefs (-1.5)",
+      "slug": "nfl-kc-la-2026-12-04",
+      "url": "https://polymarket.com/event/nfl-kc-la-2026-12-04",
+      "placed_at": "2026-12-03T01:16:39.607558+00:00",
+      "deadline": "2026-12-04T01:16:39.607558+00:00",
+      "market_ids": [
+        "7314285"
+      ],
+      "recommended_side": "NO",
+      "side_label": "Rams",
+      "entry_cost": 0.4724,
+      "edge_pct_at_placement": 9.47,
+      "predicted_win_prob": 0.5671,
+      "stake_usd": 23.54,
+      "status": "open",
+      "resolved_at": null,
+      "pnl_usd": null,
+      "fact_check": null
+    },
+    {
+      "bet_id": "calibration:nfl-det-atl-2026-12-06:7316693",
+      "tag": "calibration",
+      "market_question": "Lions vs. Falcons: O/U 54.5",
+      "slug": "nfl-det-atl-2026-12-06",
+      "url": "https://polymarket.com/event/nfl-det-atl-2026-12-06",
+      "placed_at": "2026-12-03T01:16:39.607558+00:00",
+      "deadline": "2026-12-06T18:04:39.607558+00:00",
+      "market_ids": [
+        "7316693"
+      ],
+      "recommended_side": "NO",
+      "side_label": "Under",
+      "entry_cost": 0.4925,
+      "edge_pct_at_placement": 7.46,
+      "predicted_win_prob": 0.5671,
+      "stake_usd": 22.95,
+      "status": "open",
+      "resolved_at": null,
+      "pnl_usd": null,
+      "fact_check": null
+    },
+    {
+      "bet_id": "calibration:cs2-gl1-saw2-2026-12-03:7473049",
+      "tag": "calibration",
+      "market_question": "Map Handicap: GL (-1.5) vs SAW (+1.5)",
+      "slug": "cs2-gl1-saw2-2026-12-03",
+      "url": "https://polymarket.com/event/cs2-gl1-saw2-2026-12-03",
+      "placed_at": "2026-12-03T01:16:39.607558+00:00",
+      "deadline": "2026-12-03T18:04:39.607558+00:00",
+      "market_ids": [
+        "7473049"
+      ],
+      "recommended_side": "NO",
+      "side_label": "SAW",
+      "entry_cost": 0.4925,
+      "edge_pct_at_placement": 7.46,
+      "predicted_win_prob": 0.5671,
+      "stake_usd": 22.37,
+      "status": "open",
+      "resolved_at": null,
+      "pnl_usd": null,
+      "fact_check": null
+    },
+    {
+      "bet_id": "calibration:ufc-isr-sha28-2026-12-05:7482671",
+      "tag": "calibration",
+      "market_question": "O/U 3.5 Rounds",
+      "slug": "ufc-isr-sha28-2026-12-05",
+      "url": "https://polymarket.com/event/ufc-isr-sha28-2026-12-05",
+      "placed_at": "2026-12-03T01:16:39.607558+00:00",
+      "deadline": "2026-12-06T06:04:39.607558+00:00",
+      "market_ids": [
+        "7482671"
+      ],
+      "recommended_side": "NO",
+      "side_label": "Under",
+      "entry_cost": 0.4925,
+      "edge_pct_at_placement": 7.46,
+      "predicted_win_prob": 0.5671,
+      "stake_usd": 21.81,
+      "status": "open",
+      "resolved_at": null,
+      "pnl_usd": null,
+      "fact_check": null
+    },
+    {
+      "bet_id": "calibration:nfl-was-ten-2026-12-06:7314708",
+      "tag": "calibration",
+      "market_question": "Spread: Commanders (-4.5)",
+      "slug": "nfl-was-ten-2026-12-06",
+      "url": "https://polymarket.com/event/nfl-was-ten-2026-12-06",
+      "placed_at": "2026-12-03T01:16:39.607558+00:00",
+      "deadline": "2026-12-06T18:04:39.607558+00:00",
+      "market_ids": [
+        "7314708"
+      ],
+      "recommended_side": "NO",
+      "side_label": "Titans",
+      "entry_cost": 0.5225,
+      "edge_pct_at_placement": 6.94,
+      "predicted_win_prob": 0.5919,
+      "stake_usd": 21.27,
+      "status": "open",
+      "resolved_at": null,
+      "pnl_usd": null,
+      "fact_check": null
+    },
+    {
+      "bet_id": "calibration:ucl-ars-rma-2026-12-09:7458436",
+      "tag": "calibration",
+      "market_question": "Will Real Madrid CF win on 2026-12-09?",
+      "slug": "ucl-ars-rma-2026-12-09",
+      "url": "https://polymarket.com/event/ucl-ars-rma-2026-12-09",
+      "placed_at": "2026-12-03T01:16:39.607558+00:00",
+      "deadline": "2026-12-09T20:28:39.607558+00:00",
+      "market_ids": [
+        "7458436"
+      ],
+      "recommended_side": "NO",
+      "side_label": "No",
+      "entry_cost": 0.6811,
+      "edge_pct_at_placement": 4.43,
+      "predicted_win_prob": 0.7254,
+      "stake_usd": 20.74,
+      "status": "open",
+      "resolved_at": null,
+      "pnl_usd": null,
+      "fact_check": null
+    },
+    {
+      "bet_id": "calibration:epl-tot-ful-2026-12-03-more-markets:7357205",
+      "tag": "calibration",
+      "market_question": "Tottenham Hotspur FC vs. Fulham FC: O/U 2.5",
+      "slug": "epl-tot-ful-2026-12-03-more-markets",
+      "url": "https://polymarket.com/event/epl-tot-ful-2026-12-03-more-markets",
+      "placed_at": "2026-12-03T01:16:39.607558+00:00",
+      "deadline": "2026-12-03T20:28:39.607558+00:00",
+      "market_ids": [
+        "7357205"
+      ],
+      "recommended_side": "NO",
+      "side_label": "Under",
+      "entry_cost": 0.5025,
+      "edge_pct_at_placement": 6.46,
+      "predicted_win_prob": 0.5671,
+      "stake_usd": 20.22,
+      "status": "open",
+      "resolved_at": null,
+      "pnl_usd": null,
+      "fact_check": null
+    },
+    {
+      "bet_id": "calibration:cfb-ndkst-nmx-2026-12-04:7465677",
+      "tag": "calibration",
+      "market_question": "North Dakota State vs. New Mexico: O/U 39.5",
+      "slug": "cfb-ndkst-nmx-2026-12-04",
+      "url": "https://polymarket.com/event/cfb-ndkst-nmx-2026-12-04",
+      "placed_at": "2026-12-03T01:16:39.607558+00:00",
+      "deadline": "2026-12-05T01:16:39.607558+00:00",
+      "market_ids": [
+        "7465677"
+      ],
+      "recommended_side": "NO",
+      "side_label": "Under",
+      "entry_cost": 0.5025,
+      "edge_pct_at_placement": 6.46,
+      "predicted_win_prob": 0.5671,
+      "stake_usd": 19.71,
+      "status": "open",
+      "resolved_at": null,
+      "pnl_usd": null,
+      "fact_check": null
+    },
+    {
+      "bet_id": "calibration:ufc-isr-sha28-2026-12-05:7482662",
+      "tag": "calibration",
+      "market_question": "UFC Fight Night: Israel Adesanya vs. Shara Magomedov (Middleweight, Main Card)",
+      "slug": "ufc-isr-sha28-2026-12-05",
+      "url": "https://polymarket.com/event/ufc-isr-sha28-2026-12-05",
+      "placed_at": "2026-12-03T01:16:39.607558+00:00",
+      "deadline": "2026-12-06T06:04:39.607558+00:00",
+      "market_ids": [
+        "7482662"
+      ],
+      "recommended_side": "NO",
+      "side_label": "Shara Magomedov",
+      "entry_cost": 0.5025,
+      "edge_pct_at_placement": 6.46,
+      "predicted_win_prob": 0.5671,
+      "stake_usd": 10.94,
+      "status": "open",
+      "resolved_at": null,
+      "pnl_usd": null,
       "fact_check": null
     }
   ]
