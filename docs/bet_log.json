@@ -1,6 +1,6 @@
 {
   "starting_bankroll": 1000.0,
-  "bankroll": 1187.1,
+  "bankroll": 1137.07,
   "bankroll_history": [
     {
       "date": "2026-10-26",
@@ -160,7 +160,7 @@
     },
     {
       "date": "2026-12-04",
-      "bankroll": 1187.1
+      "bankroll": 1137.07
     }
   ],
   "bets": [
@@ -4955,9 +4955,9 @@
       "edge_pct_at_placement": 8.39,
       "predicted_win_prob": 0.5664,
       "stake_usd": 23.85,
-      "status": "open",
-      "resolved_at": null,
-      "pnl_usd": null,
+      "status": "void",
+      "resolved_at": "2026-12-04T13:54:31.374935+00:00",
+      "pnl_usd": 0.0,
       "fact_check": null
     },
     {
@@ -4999,9 +4999,9 @@
       "edge_pct_at_placement": 6.98,
       "predicted_win_prob": 0.5923,
       "stake_usd": 22.67,
-      "status": "open",
-      "resolved_at": null,
-      "pnl_usd": null,
+      "status": "void",
+      "resolved_at": "2026-12-04T13:54:31.374935+00:00",
+      "pnl_usd": 0.0,
       "fact_check": null
     },
     {
@@ -5351,9 +5351,9 @@
       "edge_pct_at_placement": 9.47,
       "predicted_win_prob": 0.5671,
       "stake_usd": 24.14,
-      "status": "open",
-      "resolved_at": null,
-      "pnl_usd": null,
+      "status": "lost",
+      "resolved_at": "2026-12-04T13:54:31.374935+00:00",
+      "pnl_usd": -24.14,
       "fact_check": null
     },
     {
@@ -5373,9 +5373,9 @@
       "edge_pct_at_placement": 9.47,
       "predicted_win_prob": 0.5671,
       "stake_usd": 23.54,
-      "status": "open",
-      "resolved_at": null,
-      "pnl_usd": null,
+      "status": "lost",
+      "resolved_at": "2026-12-04T13:54:31.374935+00:00",
+      "pnl_usd": -23.54,
       "fact_check": null
     },
     {
@@ -5417,9 +5417,9 @@
       "edge_pct_at_placement": 7.46,
       "predicted_win_prob": 0.5671,
       "stake_usd": 22.37,
-      "status": "open",
-      "resolved_at": null,
-      "pnl_usd": null,
+      "status": "lost",
+      "resolved_at": "2026-12-04T13:54:31.374935+00:00",
+      "pnl_usd": -22.37,
       "fact_check": null
     },
     {
@@ -5505,9 +5505,9 @@
       "edge_pct_at_placement": 6.46,
       "predicted_win_prob": 0.5671,
       "stake_usd": 20.22,
-      "status": "open",
-      "resolved_at": null,
-      "pnl_usd": null,
+      "status": "won",
+      "resolved_at": "2026-12-04T13:54:31.374935+00:00",
+      "pnl_usd": 20.02,
       "fact_check": null
     },
     {
