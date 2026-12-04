@@ -5553,6 +5553,28 @@
       "resolved_at": null,
       "pnl_usd": null,
       "fact_check": null
+    },
+    {
+      "bet_id": "calibration:sea-bol-rom-2026-12-04:7379772",
+      "tag": "calibration",
+      "market_question": "Will Bologna FC 1909 win on 2026-12-04?",
+      "slug": "sea-bol-rom-2026-12-04",
+      "url": "https://polymarket.com/event/sea-bol-rom-2026-12-04",
+      "placed_at": "2026-12-04T03:43:39.215945+00:00",
+      "deadline": "2026-12-04T20:31:39.215945+00:00",
+      "market_ids": [
+        "7379772"
+      ],
+      "recommended_side": "NO",
+      "side_label": "No",
+      "entry_cost": 0.8274,
+      "edge_pct_at_placement": 5.44,
+      "predicted_win_prob": 0.8818,
+      "stake_usd": 19.99,
+      "status": "open",
+      "resolved_at": null,
+      "pnl_usd": null,
+      "fact_check": null
     }
   ]
 }
