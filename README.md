@@ -4,8 +4,9 @@ Runs automatically every morning. Scans open Polymarket events with a
 deadline inside a set window and looks for three separate kinds of
 mispriced positions, then lists them as ticket cards on a static dashboard.
 
-**Cost: $0, indefinitely.** It runs on GitHub Actions (cron) and GitHub
-Pages (static hosting). No server to run, nothing to keep awake.
+**Cost: $0, indefinitely.** It runs on GitHub Actions (cron) and commits
+its data to `docs/`. The dashboard that reads that data lives on
+eltutstudios.com/admin/overlay (private, in the Eltutstudios repo).
 
 ## The three signals
 
@@ -45,12 +46,12 @@ GitHub Actions, every morning, right after track_bets.py
         a GitHub issue labeled scan-health when something looks wrong,
         closes it automatically once things recover
 
-GitHub Pages (Actions-based deploy)
-   └─ docs/index.html reads results.json/calibration.json/price_log.jsonl/
-        scan_health.json client-side and renders the ledger, filters,
-        calibration curve, and a signals-found-per-day trend
-   └─ docs/archive.html reads bet_log.json and renders the paper-trading
-        track record: bankroll over time, win rate by tag, bet-by-bet ledger
+eltutstudios.com/admin/overlay (Eltutstudios repo, admin/overlay/)
+   └─ the dashboard reads results.json/calibration.json/price_log.jsonl/
+        scan_health.json and renders the ledger, filters, calibration
+        curve, and a signals-found-per-day trend
+   └─ the paper-trading page reads bet_log.json: bankroll over time,
+        win rate by tag, bet-by-bet ledger
 ```
 
 The calculation logic is documented at the top of each script. In short,
@@ -68,7 +69,7 @@ stay empty for a while after first setup.
 
 Every ARB/CAL/MIS signal gets a simulated bet, sized to its edge (bigger
 edge, bigger stake, capped so no single bet can seriously damage the
-bankroll) and drawn from a fixed $1,000 starting bankroll. `docs/archive.html`
+bankroll) and drawn from a fixed $1,000 starting bankroll. The paper-trading page
 shows the running track record: bankroll over time, win rate broken out
 by tag, and every bet with its entry price, stake, and outcome.
 
@@ -124,17 +125,11 @@ closes itself automatically once a later run comes back healthy.
    git commit -m "initial setup"
    git push
    ```
-3. **Turn on GitHub Pages with the Actions build:** Repo → Settings →
-   Pages → under "Build and deployment," set Source to *GitHub Actions*.
-   The `.github/workflows/pages.yml` workflow in this repo handles the
-   rest — it deploys `docs/` on every push that touches it. The site
-   goes live at `https://your-username.github.io/repo-name/` within
-   about a minute of the first push.
-4. **Trigger the first scan manually:** Repo → Actions → "Daily
+3. **Trigger the first scan manually:** Repo → Actions → "Daily
    Polymarket Scan" → "Run workflow." This produces the first
    `results.json` and commits it. After that it runs automatically
    every morning.
-5. **Trigger the first calibration scan too** (optional but recommended):
+4. **Trigger the first calibration scan too** (optional but recommended):
    Repo → Actions → "Weekly Calibration Scan" → "Run workflow." CAL and
    MIS signals stay empty until this has run at least once.
 

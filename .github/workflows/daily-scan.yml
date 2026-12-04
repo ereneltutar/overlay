@@ -8,7 +8,6 @@ on:
 
 permissions:
   contents: write
-  actions: write
   issues: write
 
 jobs:
@@ -120,14 +119,3 @@ jobs:
               exit 1
             fi
           fi
-
-      - name: Trigger Pages deploy
-        if: env.PUSHED == 'true'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          # A push made with the default GITHUB_TOKEN does not trigger other
-          # workflows' `on: push` (GitHub's anti-recursion safeguard), so the
-          # docs/**-triggered Pages deploy never fires on its own here.
-          # Dispatch it explicitly instead.
-          gh workflow run pages.yml --repo "$GITHUB_REPOSITORY"

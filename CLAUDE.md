@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-Overlay scans Polymarket (Gamma API, plus the CLOB API for order books) for three kinds of signals: **ARB** (negRisk baskets costing < $1), **CAL** (statistically significant favorite-longshot bias per price bucket), and **MIS** (high-volume markets far from their bucket's historical rate). It then paper-trades them against a simulated $1,000 bankroll. There is no server. GitHub Actions cron runs the Python scripts, commits JSON into `docs/`, and GitHub Pages serves `docs/` as a static dashboard.
+Overlay scans Polymarket (Gamma API, plus the CLOB API for order books) for three kinds of signals: **ARB** (negRisk baskets costing < $1), **CAL** (statistically significant favorite-longshot bias per price bucket), and **MIS** (high-volume markets far from their bucket's historical rate). It then paper-trades them against a simulated $1,000 bankroll. There is no server. GitHub Actions cron runs the Python scripts, commits JSON into `docs/`, and the dashboard at eltutstudios.com/admin/overlay reads it (see step 5).
 
 ## Commands
 
@@ -26,7 +26,7 @@ All state lives as committed files in `docs/`. Each script reads the previous st
 2. **`track_bets.py`** (same daily job) has two passes. RESOLVE settles open bets via `gamma_client.fetch_market_state`. PLACE sizes new bets from `results.json` and writes `docs/bet_log.json`. `resolve-bets.yml` also runs it with `--resolve-only` every 4h.
 3. **`fact_check_budget.py`** and **`check_scan_health.py`** run in the same daily job. The health check exits 1 on anomalies, and the workflow then files or closes a `scan-health` GitHub issue.
 4. **`calibration_scan.py`** (weekly, Monday) matches `price_log.jsonl` entries against real outcomes, caches them in `resolution_cache.json`, and writes `docs/calibration.json`. CAL and MIS produce nothing until this file exists. The scan is forward-looking by design, because Polymarket's historical price endpoint returns empty data for most markets.
-5. **`docs/index.html` + `app.js`** render the dashboard. **`archive.html` + `archive.js`** render the paper-trading record from `bet_log.json`. Everything renders client-side with no build step. All three pages (`index`, `archive`, `billing`) share `docs/overlay.css`, which follows the Eltut Studios admin style (the idea bank at eltutstudios.com/admin): self-hosted Barlow + JetBrains Mono in `docs/fonts`, the studio lockup in `docs/brand`, light and dark themes. Keep the class names and element IDs the scripts use; the CSS restyles them. Overlay is meant to move into the eltutstudios admin later.
+5. **The dashboard is not in this repo.** Since 2026-12-04 it lives at eltutstudios.com/admin/overlay (behind Cloudflare Access), with its code in the Eltutstudios repo under `admin/overlay/`. Its Worker reads the data files in `docs/` from this repo's raw GitHub URLs, so `docs/` holds data only, and the file names there are a contract: renaming or adding a file the dashboard reads means updating `OVERLAY_FILES` in Eltutstudios `src/admin.js`. GitHub Pages is off. The repo is public; making it private is a planned task (see Eltutstudios `docs/STATUS.md`).
 
 Shared modules:
 - `gamma_client.py`: the single resolution-check implementation used by both calibration and bet tracking.
