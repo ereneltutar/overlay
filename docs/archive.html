@@ -4,361 +4,124 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Overlay — Paper-Trading Archive</title>
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none';">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none';">
 <script src="theme-init.js"></script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{
-  color-scheme: light;
-  --bg: #F3F1E9;
-  --surface: #EAE6D8;
-  --ink: #1B1D22;
-  --ink-dim: #6B7280;
-  --ink-faint: #9A9585;
-  --rule: #DCD8CC;
-  --rule-strong: #1B1D22;
-  --arb: #1E9A6C;
-  --cal: #A9741C;
-  --mis: #4C51C6;
-  --loss: #B33F3F;
-  --accent: var(--cal);
-}
-@media (prefers-color-scheme: dark){
-  :root:where(:not([data-theme="light"])){
-    color-scheme: dark;
-    --bg: #0A0D12;
-    --surface: #11151C;
-    --ink: #ECE7DA;
-    --ink-dim: #7A818F;
-    --ink-faint: #4B5160;
-    --rule: #1D222B;
-    --rule-strong: #ECE7DA;
-    --arb: #21A97A;
-    --cal: #B87F22;
-    --mis: #6B74E0;
-    --loss: #D9615F;
-    --accent: var(--cal);
-  }
-}
-:root[data-theme="dark"]{
-  color-scheme: dark;
-  --bg: #0A0D12;
-  --surface: #11151C;
-  --ink: #ECE7DA;
-  --ink-dim: #7A818F;
-  --ink-faint: #4B5160;
-  --rule: #1D222B;
-  --rule-strong: #ECE7DA;
-  --arb: #21A97A;
-  --cal: #B87F22;
-  --mis: #6B74E0;
-  --loss: #D9615F;
-  --accent: var(--cal);
-}
-:root[data-theme="light"]{
-  color-scheme: light;
-  --bg: #F3F1E9;
-  --surface: #EAE6D8;
-  --ink: #1B1D22;
-  --ink-dim: #6B7280;
-  --ink-faint: #9A9585;
-  --rule: #DCD8CC;
-  --rule-strong: #1B1D22;
-  --arb: #1E9A6C;
-  --cal: #A9741C;
-  --mis: #4C51C6;
-  --loss: #B33F3F;
-  --accent: var(--cal);
-}
-
-*{ box-sizing: border-box; }
-html{ background: var(--bg); }
-body{
-  margin: 0;
-  background: var(--bg);
-  color: var(--ink);
-  font-family: 'IBM Plex Sans', sans-serif;
-  -webkit-font-smoothing: antialiased;
-}
-
-.wrap{ max-width: 760px; margin: 0 auto; padding: 44px 24px 90px; }
-a{ color: inherit; }
-
-.theme-toggle{
-  position: fixed; top: 16px; right: 16px; z-index: 20;
-  font-family: 'IBM Plex Mono', monospace; font-size: 11px; font-weight: 600;
-  letter-spacing: .04em; color: var(--ink-dim);
-  background: var(--surface); border: 1px solid var(--rule); border-radius: 5px;
-  padding: 6px 10px; cursor: pointer;
-}
-.theme-toggle:hover{ color: var(--ink); border-color: var(--ink-faint); }
-
-.masthead{ display:flex; align-items:baseline; justify-content:space-between; flex-wrap:wrap; gap:8px 20px; margin-bottom:6px; }
-.brand{ font-family:'IBM Plex Mono', monospace; font-size:13px; font-weight:700; letter-spacing:2.5px; text-transform:uppercase; color:var(--ink); }
-.brand-sub{ font-family:'IBM Plex Mono', monospace; font-size:11px; color:var(--ink-dim); letter-spacing:.03em; }
-.nav-back{ font-family:'IBM Plex Mono', monospace; font-size:11.5px; color:var(--ink-dim); text-decoration:underline; text-underline-offset:3px; }
-.nav-back:hover{ color:var(--ink); }
-.etymology{ font-family:'IBM Plex Sans', sans-serif; font-style:italic; font-size:12px; color:var(--ink-faint); max-width:52ch; line-height:1.5; margin:10px 0 28px; }
-
-.ticker{ display:flex; flex-wrap:wrap; gap:6px 18px; font-family:'IBM Plex Mono', monospace; font-size:11.5px; color:var(--ink-dim); padding:10px 0; border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); margin-bottom:36px; }
-.ticker span{ white-space:nowrap; }
-.ticker b{ color:var(--ink); font-weight:600; font-variant-numeric:tabular-nums; }
-.ticker .live-dot{ width:6px; height:6px; border-radius:50%; background:var(--arb); display:inline-block; margin-right:6px; box-shadow:0 0 0 3px color-mix(in srgb, var(--arb) 20%, transparent); }
-
-.hero-count{ font-family:'IBM Plex Mono', monospace; font-weight:700; font-size:clamp(48px,12vw,72px); line-height:.9; color:var(--ink); font-variant-numeric:tabular-nums; }
-.hero-count.up{ color:var(--arb); }
-.hero-count.down{ color:var(--loss); }
-.hero-label{ font-family:'IBM Plex Mono', monospace; font-size:13px; letter-spacing:1.5px; text-transform:uppercase; color:var(--ink-dim); margin-top:8px; }
-.hero-context{ display:flex; flex-wrap:wrap; gap:4px 22px; margin-top:18px; font-family:'IBM Plex Mono', monospace; font-size:12.5px; color:var(--ink-dim); }
-.hero-context b{ color:var(--ink); font-variant-numeric:tabular-nums; font-weight:600; }
-.hero-context b.up{ color:var(--arb); }
-.hero-context b.down{ color:var(--loss); }
-
-.rule-thick{ border:none; border-top:2px solid var(--rule-strong); opacity:.9; margin:30px 0 26px; }
-
-.ledger-filters{ display:flex; flex-wrap:wrap; gap:12px 32px; }
-.filter-group{ display:flex; flex-wrap:wrap; gap:8px; }
-.chip-btn{
-  font-family:'IBM Plex Mono', monospace; font-size:11.5px; font-weight:600; letter-spacing:.03em;
-  color:var(--ink-dim); background:transparent; border:1px solid var(--rule); border-radius:20px;
-  padding:7px 13px; cursor:pointer; display:inline-flex; align-items:center; gap:7px;
-  transition:border-color .15s ease, color .15s ease, background-color .15s ease;
-}
-.chip-btn .dot{ width:7px; height:7px; border-radius:50%; flex-shrink:0; }
-.chip-btn[data-tier="all"] .dot{ background:var(--ink-faint); }
-.chip-btn[data-tier="arbitrage"] .dot{ background:var(--arb); }
-.chip-btn[data-tier="calibration"] .dot{ background:var(--cal); }
-.chip-btn[data-tier="mispricing"] .dot{ background:var(--mis); }
-.chip-btn b{ font-variant-numeric:tabular-nums; }
-.chip-btn:hover{ border-color:var(--ink-faint); color:var(--ink); }
-.chip-btn.active{ border-color:var(--ink); color:var(--ink); background:var(--surface); }
-.chip-btn.active[data-status="won"]{ border-color:var(--arb); color:var(--arb); }
-.chip-btn.active[data-status="lost"]{ border-color:var(--loss); color:var(--loss); }
-
-.sort-label{ font-family:'IBM Plex Mono', monospace; font-size:11px; font-weight:600; letter-spacing:.03em; color:var(--ink-faint); align-self:center; }
-.sort-wrap{ position:relative; display:inline-flex; align-items:center; }
-.sort-select{
-  font-family:'IBM Plex Mono', monospace; font-size:11.5px; font-weight:600; letter-spacing:.03em;
-  color:var(--ink-dim); background:var(--surface); border:1px solid var(--rule); border-radius:6px;
-  padding:7px 26px 7px 12px; cursor:pointer; appearance:none; -webkit-appearance:none; -moz-appearance:none;
-}
-.sort-wrap:hover .sort-select{ border-color:var(--ink-faint); color:var(--ink); }
-.sort-select:focus-visible{ outline:none; border-color:var(--ink); }
-.sort-caret{ position:absolute; right:10px; top:50%; transform:translateY(-50%); color:var(--ink-faint); pointer-events:none; transition:color .15s ease; }
-.sort-wrap:hover .sort-caret{ color:var(--ink); }
-
-.panel{ background:var(--surface); border:1px solid var(--rule); border-radius:10px; padding:22px 22px 18px; margin-bottom:34px; }
-.panel-head{ display:flex; justify-content:space-between; align-items:baseline; gap:12px; margin-bottom:4px; flex-wrap:wrap; }
-.panel-title{ font-family:'IBM Plex Sans', sans-serif; font-weight:600; font-size:15px; margin:0; }
-.panel-title .tag-dot{ display:inline-block; width:8px; height:8px; border-radius:50%; background:var(--cal); margin-right:8px; vertical-align:middle; }
-.panel-meta{ font-family:'IBM Plex Mono', monospace; font-size:11px; color:var(--ink-dim); }
-.panel-desc{ font-family:'IBM Plex Sans', sans-serif; font-size:12.5px; line-height:1.6; color:var(--ink-dim); max-width:62ch; margin:8px 0 16px; }
-.panel-desc b{ color:var(--ink); }
-.chart-wrap{ overflow-x:auto; }
-.chart-wrap svg{ display:block; width:100%; height:auto; min-width:420px; }
-.axis-label{ font-family:'IBM Plex Mono', monospace; font-size:9.5px; fill:var(--ink-faint); }
-.grid-line{ stroke:var(--rule); stroke-width:1; }
-.diag-line{ stroke:var(--ink-faint); stroke-width:1.5; stroke-dasharray:3 4; fill:none; }
-.chart-caption{ font-family:'IBM Plex Mono', monospace; font-size:11px; color:var(--ink-dim); margin-top:8px; }
-.chart-caption b{ color:var(--ink); }
-.predict-dot-filled{ fill:var(--cal); stroke:var(--bg); stroke-width:1.5; }
-.predict-dot-open{ fill:none; stroke:var(--ink-faint); stroke-width:1.3; }
-
-.stat-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:22px; padding-top:20px; border-top:1px solid var(--rule); }
-.stat-card{ }
-.stat-card-tag{ display:flex; align-items:center; gap:6px; font-family:'IBM Plex Mono', monospace; font-size:11px; font-weight:700; letter-spacing:.4px; margin-bottom:6px; }
-.stat-card-tag .dot{ width:7px; height:7px; border-radius:50%; flex-shrink:0; }
-.stat-card[data-tier="arbitrage"] .dot{ background:var(--arb); } .stat-card[data-tier="arbitrage"] .stat-card-tag{ color:var(--arb); }
-.stat-card[data-tier="calibration"] .dot{ background:var(--cal); } .stat-card[data-tier="calibration"] .stat-card-tag{ color:var(--cal); }
-.stat-card[data-tier="mispricing"] .dot{ background:var(--mis); } .stat-card[data-tier="mispricing"] .stat-card-tag{ color:var(--mis); }
-.stat-card-rate{ font-family:'IBM Plex Mono', monospace; font-weight:700; font-size:22px; color:var(--ink); font-variant-numeric:tabular-nums; line-height:1; }
-.stat-card-sub{ font-family:'IBM Plex Mono', monospace; font-size:10.5px; color:var(--ink-dim); margin-top:5px; }
-.stat-card-sub2{ font-family:'IBM Plex Mono', monospace; font-size:10.5px; color:var(--ink-faint); margin-top:3px; }
-
-.disclaimer{ font-family:'IBM Plex Sans', sans-serif; font-size:12.5px; line-height:1.65; color:var(--ink-dim); max-width:64ch; margin:0 0 30px; }
-.disclaimer b{ color:var(--ink); }
-
-.ledger-head{ display:flex; justify-content:space-between; align-items:baseline; margin-bottom:10px; flex-wrap:wrap; gap:6px; }
-.ledger-title{ font-family:'IBM Plex Mono', monospace; font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--ink-dim); }
-
-.entry{
-  display:block; text-decoration:none; color:inherit;
-  padding:20px 16px 20px 18px; margin:0 0 2px;
-  border-bottom:1px solid var(--rule); border-left:3px solid transparent; border-radius:0 4px 4px 0;
-  transition:background-color .15s ease, border-color .15s ease;
-}
-.entry[data-tier="arbitrage"]{ border-left-color:var(--arb); }
-.entry[data-tier="calibration"]{ border-left-color:var(--cal); }
-.entry[data-tier="mispricing"]{ border-left-color:var(--mis); }
-.ledger .entry:first-of-type{ padding-top:16px; }
-.entry:hover, .entry:focus-visible{ background-color:var(--surface); outline:none; }
-
-.entry-head{ display:flex; align-items:baseline; gap:10px; margin-bottom:6px; flex-wrap:wrap; }
-.entry-title{ font-family:'IBM Plex Sans', sans-serif; font-weight:600; font-size:15.5px; line-height:1.4; margin:0; flex:1; min-width:180px; }
-.entry-pnl{ font-family:'IBM Plex Mono', monospace; font-weight:700; font-size:16px; white-space:nowrap; flex-shrink:0; font-variant-numeric:tabular-nums; }
-.entry-pnl.won{ color:var(--arb); }
-.entry-pnl.lost{ color:var(--loss); }
-.entry-pnl.void, .entry-pnl.open{ color:var(--ink-dim); }
-
-.tag{ font-family:'IBM Plex Mono', monospace; font-size:10px; font-weight:700; letter-spacing:.5px; border-radius:3px; padding:2px 6px; flex-shrink:0; align-self:center; border:1px solid currentColor; }
-.entry[data-tier="arbitrage"] .tag{ color:var(--arb); }
-.entry[data-tier="calibration"] .tag{ color:var(--cal); }
-.entry[data-tier="mispricing"] .tag{ color:var(--mis); }
-
-.status-badge{ font-family:'IBM Plex Mono', monospace; font-size:10px; font-weight:700; letter-spacing:.5px; border-radius:3px; padding:2px 6px; flex-shrink:0; align-self:center; display:inline-flex; align-items:center; gap:5px; }
-.status-badge.won{ color:var(--arb); background:color-mix(in srgb, var(--arb) 14%, transparent); }
-.status-badge.lost{ color:var(--loss); background:color-mix(in srgb, var(--loss) 14%, transparent); }
-.status-badge.void{ color:var(--ink-dim); background:color-mix(in srgb, var(--ink-faint) 18%, transparent); }
-.status-badge.open{ color:var(--ink-dim); }
-.status-badge .pulse{ width:6px; height:6px; border-radius:50%; background:var(--ink-dim); display:inline-block; animation:pulse 1.4s ease-in-out infinite; }
-
-.entry-meta{ font-family:'IBM Plex Mono', monospace; font-size:11.5px; color:var(--ink-dim); margin-bottom:12px; }
-
-.entry-foot{ display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:4px 12px; font-family:'IBM Plex Mono', monospace; font-size:12px; color:var(--ink-dim); }
-.entry-foot .stake{ color:var(--ink); font-weight:600; font-variant-numeric:tabular-nums; }
-.side-badge{ font-family:'IBM Plex Mono', monospace; font-size:10px; font-weight:700; letter-spacing:.5px; border-radius:3px; padding:1px 5px; border:1px solid currentColor; color:var(--ink-dim); margin-right:6px; display:inline-block; max-width:16ch; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; vertical-align:bottom; }
-.entry-foot .open-link{ color:var(--ink-dim); transition:color .15s ease; }
-.entry[data-tier="arbitrage"]:hover .open-link{ color:var(--arb); }
-.entry[data-tier="calibration"]:hover .open-link{ color:var(--cal); }
-.entry[data-tier="mispricing"]:hover .open-link{ color:var(--mis); }
-
-.state{ padding:30px 4px 6px; border-top:1px dashed var(--rule); margin-top:6px; }
-.state-msg{ font-family:'IBM Plex Mono', monospace; font-size:14px; color:var(--ink); margin-bottom:8px; display:flex; align-items:center; gap:10px; }
-.state-sub{ font-family:'IBM Plex Sans', sans-serif; font-size:12.5px; color:var(--ink-dim); line-height:1.6; max-width:56ch; }
-
-.pulse{ width:7px; height:7px; border-radius:50%; background:var(--accent); display:inline-block; animation:pulse 1.4s ease-in-out infinite; }
-@keyframes pulse{ 0%,100%{ opacity:.3; } 50%{ opacity:1; } }
-
-footer{ margin-top:50px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:6px 16px; font-family:'IBM Plex Mono', monospace; font-size:11px; color:var(--ink-dim); padding-top:16px; border-top:1px solid var(--rule); }
-footer a{ color:var(--ink-dim); text-decoration:underline; text-underline-offset:2px; }
-footer a:hover{ color:var(--ink); }
-
-@media (prefers-reduced-motion: reduce){
-  *, *::before, *::after{ animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; }
-  .pulse{ animation:none; opacity:.8; }
-}
-
-@media (max-width:560px){
-  .wrap{ padding:32px 16px 72px; }
-  .hero-count{ font-size:clamp(38px,16vw,52px); }
-  .entry-title{ font-size:14.5px; }
-  .entry-pnl{ font-size:14.5px; }
-  .panel{ padding:18px 16px 16px; }
-  .stat-grid{ grid-template-columns:1fr; gap:18px; }
-}
-</style>
+<link rel="stylesheet" href="overlay.css">
 </head>
 <body>
-
-<button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle theme">◐ theme</button>
-
-<div class="wrap">
-
-  <div class="masthead">
-    <div class="brand">Overlay</div>
-    <a class="nav-back" href="./index.html">← back to dashboard</a>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <a class="topbar__home" href="https://eltutstudios.com/" translate="no"><img class="logo--ink" src="brand/eltut-lockup-ink.svg" alt="Eltut Studios" width="198" height="26"><img class="logo--white" src="brand/eltut-lockup-white.svg" alt="Eltut Studios" width="198" height="26"></a>
+  <a class="topbar__area" href="https://eltutstudios.com/admin" lang="en" translate="no">Admin</a>
+  <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle theme"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="6.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.75a6.25 6.25 0 0 1 0 12.5z" fill="currentColor"/></svg><span>Theme</span></button>
+</header>
+<main class="page" id="main" tabindex="-1">
+  <div class="page__head">
+    <h1 class="page__title">Overlay</h1>
+    <p class="page__sub">Polymarket paper-trading archive</p>
+    <nav class="tabs" aria-label="Overlay sections"><a href="./index.html">Dashboard</a><a href="./archive.html" aria-current="page">Paper trading</a><a href="./billing.html">Billing</a></nav>
   </div>
-  <div class="brand-sub">Polymarket paper-trading archive</div>
-  <p class="etymology">Every ARB/CAL/MIS signal this project has ever surfaced gets a real paper bet: a stake sized to its edge, drawn from a fixed $1,000 starting bankroll, tracked until its market resolves. This is the track record, not the pitch.</p>
+  <p class="page__lede">Every ARB/CAL/MIS signal this project has ever surfaced gets a real paper bet: a stake sized to its edge, drawn from a fixed $1,000 starting bankroll, tracked until its market resolves. This is the track record, not the pitch.</p>
 
-  <div class="ticker">
-    <span><span class="live-dot"></span>started Aug 6 2026 with $1,000</span>
-    <span><b id="tkTotal">—</b> bets placed all-time</span>
-    <span><b id="tkOpen">—</b> currently open (<b id="tkOpenUsd">—</b> pending)</span>
-    <span><b id="tkResolved">—</b> resolved</span>
+  <section class="kpis" aria-label="Bankroll at a glance">
+    <div class="kpi kpi--lead">
+      <span class="kpi__label">Current bankroll</span>
+      <span class="hero-count" id="bankrollAmount">—</span>
+      <span class="kpi__foot"><span>return <b id="returnPct">—</b></span><span>max drawdown <b id="maxDrawdown">—</b></span></span>
+    </div>
+    <div class="kpi">
+      <span class="kpi__label">Cash on hand</span>
+      <span class="kpi__value" id="availableAmount">—</span>
+      <span class="kpi__foot"><span>pending in open bets <b id="pendingAmount">—</b></span></span>
+    </div>
+    <div class="kpi">
+      <span class="kpi__label">Bets placed all-time</span>
+      <span class="kpi__value" id="tkTotal">—</span>
+      <span class="kpi__foot"><span><b id="tkOpen">—</b> open (<b id="tkOpenUsd">—</b>)</span><span><b id="tkResolved">—</b> resolved</span></span>
+    </div>
+    <div class="kpi">
+      <span class="kpi__label">Win rate (CAL+MIS)</span>
+      <span class="kpi__value kpi__value--long" id="headlineWinRate">—</span>
+      <span class="kpi__foot"><span>by $ staked <b id="headlineWinRateByStake">—</b></span><span><span class="live-dot"></span>started Aug 6 2026 with $1,000</span></span>
+    </div>
+  </section>
+
+  <div class="grid-2">
+    <section class="panel" id="bankrollPanel" aria-labelledby="bankrollTitle">
+      <div class="panel-head">
+        <h2 class="panel-title" id="bankrollTitle"><span class="tag-dot"></span>Bankroll over time</h2>
+        <span class="panel-meta" id="bankrollMetaDate">—</span>
+      </div>
+      <p class="panel-desc">
+        Every bet draws its stake from this bankroll and returns it plus or minus P&amp;L once the market
+        resolves. The dashed line marks the $1,000 starting point. The line only moves on days a bet
+        actually resolved, not while positions are still open.
+      </p>
+      <div id="bankrollBody">
+        <div class="chart-wrap">
+          <svg id="bankrollChart" viewBox="0 0 680 220" role="img" aria-label="Bankroll over time chart"></svg>
+        </div>
+        <p class="chart-caption" id="bankrollCaption"></p>
+      </div>
+
+      <div class="stat-grid" id="statGrid">
+        <div class="stat-card" data-tier="arbitrage">
+          <div class="stat-card-tag"><i class="dot"></i>ARB</div>
+          <div class="stat-card-rate" id="rate-arbitrage">—</div>
+          <div class="stat-card-sub" id="sub-arbitrage">—</div>
+          <div class="stat-card-sub2" id="sub2-arbitrage">—</div>
+        </div>
+        <div class="stat-card" data-tier="calibration">
+          <div class="stat-card-tag"><i class="dot"></i>CAL</div>
+          <div class="stat-card-rate" id="rate-calibration">—</div>
+          <div class="stat-card-sub" id="sub-calibration">—</div>
+          <div class="stat-card-sub2" id="sub2-calibration">—</div>
+        </div>
+        <div class="stat-card" data-tier="mispricing">
+          <div class="stat-card-tag"><i class="dot"></i>MIS</div>
+          <div class="stat-card-rate" id="rate-mispricing">—</div>
+          <div class="stat-card-sub" id="sub-mispricing">—</div>
+          <div class="stat-card-sub2" id="sub2-mispricing">—</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="stack">
+      <section class="panel" id="calCheckPanel" aria-labelledby="calCheckTitle">
+        <div class="panel-head">
+          <h2 class="panel-title" id="calCheckTitle"><span class="tag-dot"></span>Predicted vs realized</h2>
+          <span class="panel-meta" id="calCheckMeta">—</span>
+        </div>
+        <p class="panel-desc">
+          For every resolved CAL/MIS bet, the model's predicted win probability at the moment it was
+          placed, bucketed against how often that bucket actually won. The dashed line marks perfect
+          calibration. Bucketed coarsely (25-point-wide bins) since sample sizes here are far smaller
+          than the main dashboard's calibration curve. Filled dot = at least 5 resolved bets in that
+          bucket. Open ring = fewer than that; still shown, just noisier. This isn't a formal
+          significance test at these sample sizes, just a rough read on whether the signals lean
+          accurate or overconfident.
+        </p>
+        <div id="calCheckBody">
+          <div class="chart-wrap">
+            <svg id="calCheckChart" viewBox="0 0 680 300" role="img" aria-label="Predicted versus realized win rate chart"></svg>
+          </div>
+          <p class="chart-caption" id="calCheckCaption"></p>
+        </div>
+      </section>
+      <section class="panel note" aria-labelledby="simTitle">
+        <div class="panel-head"><h2 class="panel-title" id="simTitle">About the simulation</h2></div>
+        <p>This is a simulation, not real trading. Stakes are sized to edge (bigger edge, bigger stake,
+        capped so no single bet can seriously damage the bankroll) and drawn from a fixed $1,000 start.
+        <b>ARB</b> payouts get a small random execution haircut applied at resolution (0-2 points off the
+        edge) so a structurally near-guaranteed trade doesn't just read as a permanent win streak. A
+        market that resolves ambiguously or gets cancelled is marked <b>void</b>: the stake is returned
+        and it's excluded from win-rate math. None of this is investment advice.</p>
+      </section>
+    </div>
   </div>
-
-  <div class="hero">
-    <div class="hero-count" id="bankrollAmount">—</div>
-    <div class="hero-label">current bankroll · started at $1,000.00</div>
-    <div class="hero-context">
-      <span>return <b id="returnPct">—</b></span>
-      <span>available (cash on hand) <b id="availableAmount">—</b></span>
-      <span>pending in open bets <b id="pendingAmount">—</b></span>
-      <span>max drawdown <b id="maxDrawdown">—</b></span>
-    </div>
-    <div class="hero-context" style="margin-top:6px;">
-      <span>win rate by count (CAL+MIS) <b id="headlineWinRate">—</b></span>
-      <span>win rate by $ staked (CAL+MIS) <b id="headlineWinRateByStake">—</b></span>
-    </div>
-  </div>
-
-  <hr class="rule-thick">
-
-  <div class="panel" id="bankrollPanel">
-    <div class="panel-head">
-      <p class="panel-title"><span class="tag-dot"></span>Bankroll Over Time</p>
-      <span class="panel-meta" id="bankrollMetaDate">—</span>
-    </div>
-    <p class="panel-desc">
-      Every bet draws its stake from this bankroll and returns it plus or minus P&L once the market
-      resolves. The dashed line marks the $1,000 starting point. The line only moves on days a bet
-      actually resolved, not while positions are still open.
-    </p>
-    <div id="bankrollBody">
-      <div class="chart-wrap">
-        <svg id="bankrollChart" viewBox="0 0 680 220" role="img" aria-label="Bankroll over time chart"></svg>
-      </div>
-      <p class="chart-caption" id="bankrollCaption"></p>
-    </div>
-
-    <div class="stat-grid" id="statGrid">
-      <div class="stat-card" data-tier="arbitrage">
-        <div class="stat-card-tag"><i class="dot"></i>ARB</div>
-        <div class="stat-card-rate" id="rate-arbitrage">—</div>
-        <div class="stat-card-sub" id="sub-arbitrage">—</div>
-        <div class="stat-card-sub2" id="sub2-arbitrage">—</div>
-      </div>
-      <div class="stat-card" data-tier="calibration">
-        <div class="stat-card-tag"><i class="dot"></i>CAL</div>
-        <div class="stat-card-rate" id="rate-calibration">—</div>
-        <div class="stat-card-sub" id="sub-calibration">—</div>
-        <div class="stat-card-sub2" id="sub2-calibration">—</div>
-      </div>
-      <div class="stat-card" data-tier="mispricing">
-        <div class="stat-card-tag"><i class="dot"></i>MIS</div>
-        <div class="stat-card-rate" id="rate-mispricing">—</div>
-        <div class="stat-card-sub" id="sub-mispricing">—</div>
-        <div class="stat-card-sub2" id="sub2-mispricing">—</div>
-      </div>
-    </div>
-  </div>
-
-  <div class="panel" id="calCheckPanel">
-    <div class="panel-head">
-      <p class="panel-title"><span class="tag-dot"></span>Predicted vs Realized</p>
-      <span class="panel-meta" id="calCheckMeta">—</span>
-    </div>
-    <p class="panel-desc">
-      For every resolved CAL/MIS bet, the model's predicted win probability at the moment it was
-      placed, bucketed against how often that bucket actually won. The dashed line marks perfect
-      calibration. Bucketed coarsely (25-point-wide bins) since sample sizes here are far smaller
-      than the main dashboard's calibration curve. Filled dot = at least 5 resolved bets in that
-      bucket. Open ring = fewer than that; still shown, just noisier. This isn't a formal
-      significance test at these sample sizes, just a rough read on whether the signals lean
-      accurate or overconfident.
-    </p>
-    <div id="calCheckBody">
-      <div class="chart-wrap">
-        <svg id="calCheckChart" viewBox="0 0 680 300" role="img" aria-label="Predicted versus realized win rate chart"></svg>
-      </div>
-      <p class="chart-caption" id="calCheckCaption"></p>
-    </div>
-  </div>
-
-  <p class="disclaimer">
-    This is a simulation, not real trading. Stakes are sized to edge (bigger edge, bigger stake,
-    capped so no single bet can seriously damage the bankroll) and drawn from a fixed $1,000 start.
-    <b>ARB</b> payouts get a small random execution haircut applied at resolution (0-2 points off the
-    edge) so a structurally near-guaranteed trade doesn't just read as a permanent win streak. A
-    market that resolves ambiguously or gets cancelled is marked <b>void</b>: the stake is returned
-    and it's excluded from win-rate math. None of this is investment advice.
-  </p>
 
   <div class="ledger-head">
-    <span class="ledger-title">Bet Ledger</span>
+    <div class="ledger-heading"><h2>Bet ledger</h2></div>
     <div class="ledger-filters">
       <div class="filter-group" id="filterCategory">
         <button class="chip-btn active" data-tier="all" type="button">All <b id="cnt-all">0</b></button>
@@ -394,11 +157,11 @@ footer a:hover{ color:var(--ink); }
     <div class="state"><span class="state-msg"><span class="pulse"></span>Loading</span></div>
   </div>
 
-  <footer>
+  <footer class="site-footer">
     <span>updates alongside the daily scan · data source gamma-api.polymarket.com</span>
     <a href="./index.html">dashboard ↗</a>
   </footer>
-</div>
+</main>
 
 <script src="archive.js"></script>
 </body>
