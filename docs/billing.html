@@ -60,35 +60,35 @@
       <div id="dailyBody">
         <div class="state"><span class="state-msg"><span class="pulse"></span>Loading</span></div>
       </div>
-      <div class="stat-grid">
-        <div class="stat-card">
-          <div class="stat-card-tag">Today</div>
-          <div class="stat-card-rate" id="todayCost">—</div>
-          <div class="stat-card-sub" id="todaySub">—</div>
-          <div class="stat-card-sub2" id="todaySub2">—</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-card-tag">Month to date</div>
-          <div class="stat-card-rate" id="monthCost">—</div>
-          <div class="stat-card-sub" id="monthSub">—</div>
-          <div class="stat-card-sub2" id="monthSub2">—</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-card-tag">All time</div>
-          <div class="stat-card-rate" id="allTimeCost">—</div>
-          <div class="stat-card-sub" id="allTimeSub">—</div>
-          <div class="stat-card-sub2" id="allTimeSub2">—</div>
-        </div>
-      </div>
     </section>
 
-    <section class="panel note" aria-labelledby="costTitle">
-      <div class="panel-head"><h2 class="panel-title" id="costTitle">Where the numbers come from</h2></div>
-      <p>Costs are <b>estimated</b> from each call's token and web-search counts (see <code>llm_fact_check.py</code>),
-      not pulled from a live billing API. They're billed to the Anthropic API account behind
-      <code>ANTHROPIC_API_KEY</code>, separate from any Claude.ai subscription. Trust your Anthropic
-      Console invoice over this page if they ever disagree.</p>
-    </section>
+    <div class="stack stack--stats">
+      <section class="panel note" aria-labelledby="costTitle">
+        <div class="panel-head"><h2 class="panel-title" id="costTitle">Where the numbers come from</h2></div>
+        <p>Costs are <b>estimated</b> from each call's token and web-search counts (see <code>llm_fact_check.py</code>),
+        not pulled from a live billing API. They're billed to the Anthropic API account behind
+        <code>ANTHROPIC_API_KEY</code>, separate from any Claude.ai subscription. Trust your Anthropic
+        Console invoice over this page if they ever disagree.</p>
+      </section>
+      <div class="stat-card">
+        <div class="stat-card-tag">Today</div>
+        <div class="stat-card-rate" id="todayCost">—</div>
+        <div class="stat-card-sub" id="todaySub">—</div>
+        <div class="stat-card-sub2" id="todaySub2">—</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-card-tag">Month to date</div>
+        <div class="stat-card-rate" id="monthCost">—</div>
+        <div class="stat-card-sub" id="monthSub">—</div>
+        <div class="stat-card-sub2" id="monthSub2">—</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-card-tag">All time</div>
+        <div class="stat-card-rate" id="allTimeCost">—</div>
+        <div class="stat-card-sub" id="allTimeSub">—</div>
+        <div class="stat-card-sub2" id="allTimeSub2">—</div>
+      </div>
+    </div>
   </div>
 
   <section class="panel" aria-labelledby="ledgerTitle">

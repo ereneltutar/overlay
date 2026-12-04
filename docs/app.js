@@ -50,7 +50,8 @@ function escapeHtml(str){
 /* ============ calibration curve chart ============ */
 function renderCalibrationChart(bins){
   const svg = document.getElementById('calChart');
-  const W = 680, H = 300;
+  // Size comes from the svg's viewBox in the page, so the layout decides the height.
+  const W = svg.viewBox.baseVal.width || 680, H = svg.viewBox.baseVal.height || 300;
   const padL = 44, padR = 16, padT = 14, padB = 34;
   const plotW = W - padL - padR, plotH = H - padT - padB;
   const x = p => padL + p * plotW;

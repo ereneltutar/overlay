@@ -84,7 +84,8 @@ function renderBankrollChart(history, startingBankroll){
     caption.textContent = 'Not enough history yet for a chart. Check back once a few bets have resolved.';
     return;
   }
-  const W = 680, H = 220;
+  // Size comes from the svg's viewBox in the page, so the layout decides the height.
+  const W = svg.viewBox.baseVal.width || 680, H = svg.viewBox.baseVal.height || 220;
   const padL = 54, padR = 16, padT = 14, padB = 26;
   const plotW = W - padL - padR, plotH = H - padT - padB;
 
@@ -193,7 +194,8 @@ function renderCalibrationCheck(bets){
     buckets.push({ lo, hi, midpoint: (lo+hi)/2, n, realizedRate: n > 0 ? k/n : null });
   }
 
-  const W = 680, H = 300;
+  // Size comes from the svg's viewBox in the page, so the layout decides the height.
+  const W = svg.viewBox.baseVal.width || 680, H = svg.viewBox.baseVal.height || 300;
   const padL = 44, padR = 16, padT = 14, padB = 34;
   const plotW = W - padL - padR, plotH = H - padT - padB;
   const x = p => padL + p * plotW;

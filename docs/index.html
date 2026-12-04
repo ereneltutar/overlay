@@ -58,31 +58,33 @@
       </p>
       <div id="calBody">
         <div class="chart-wrap">
-          <svg id="calChart" viewBox="0 0 680 300" role="img" aria-label="Calibration curve chart"></svg>
+          <svg id="calChart" viewBox="0 0 680 380" role="img" aria-label="Calibration curve chart"></svg>
         </div>
         <p class="chart-caption" id="calCaption"></p>
       </div>
     </section>
 
     <div class="stack">
-      <section class="panel spark-row" aria-label="Price points archived">
-        <div class="spark-stats">
-          <div class="spark-num" id="sparkTotal">—</div>
-          <div class="spark-num-label">price points archived</div>
-        </div>
-        <div class="spark-chart">
-          <svg id="sparkChart" viewBox="0 0 460 64" role="img" aria-label="Archive growth chart"></svg>
-        </div>
-      </section>
-      <section class="panel spark-row" aria-label="Signals per day">
-        <div class="spark-stats">
-          <div class="spark-num" id="signalSparkAvg">—</div>
-          <div class="spark-num-label">avg signals/day</div>
-        </div>
-        <div class="spark-chart">
-          <svg id="signalSparkChart" viewBox="0 0 460 64" role="img" aria-label="Signals found per day chart"></svg>
-        </div>
-      </section>
+      <div class="pair">
+        <section class="panel spark-row" aria-label="Price points archived">
+          <div class="spark-stats">
+            <div class="spark-num" id="sparkTotal">—</div>
+            <div class="spark-num-label">price points archived</div>
+          </div>
+          <div class="spark-chart">
+            <svg id="sparkChart" viewBox="0 0 460 64" role="img" aria-label="Archive growth chart"></svg>
+          </div>
+        </section>
+        <section class="panel spark-row" aria-label="Signals per day">
+          <div class="spark-stats">
+            <div class="spark-num" id="signalSparkAvg">—</div>
+            <div class="spark-num-label">avg signals/day</div>
+          </div>
+          <div class="spark-chart">
+            <svg id="signalSparkChart" viewBox="0 0 460 64" role="img" aria-label="Signals found per day chart"></svg>
+          </div>
+        </section>
+      </div>
       <section class="panel note" aria-labelledby="readTitle">
         <div class="panel-head"><h2 class="panel-title" id="readTitle">How to read the tags</h2></div>
         <p><span class="tagref arb">ARB</span> rows show cases where buying every mutually exclusive outcome at the

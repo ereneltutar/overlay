@@ -316,10 +316,11 @@ b {
   margin: 0 auto;
   padding: 28px 20px 64px;
 }
+/* Title and subtitle share a baseline; the tabs centre on the row. */
 .page__head {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
+  align-items: baseline;
   gap: 8px 20px;
 }
 .page__title {
@@ -341,6 +342,7 @@ b {
 .tabs {
   display: inline-flex;
   flex-wrap: wrap;
+  align-self: center;
   margin-left: auto;
   padding: 3px;
   border-radius: var(--radius-pill);
@@ -442,24 +444,43 @@ b {
 
 /* ---------- Panels and the dashboard grid ---------- */
 
+/* Both columns of a grid row end on the same line: the cards stretch, and
+   each page sizes its main chart (the svg viewBox) so the left card's
+   content roughly fills the height the right column needs. */
 .grid-2 {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 16px;
-  align-items: start;
+  align-items: stretch;
   margin-bottom: 16px;
 }
 .grid-main {
   display: grid;
   grid-template-columns: minmax(0, 2fr) minmax(300px, 1fr);
   gap: 16px;
-  align-items: start;
+  align-items: stretch;
   margin-bottom: 16px;
 }
 .stack {
-  display: grid;
+  display: flex;
+  flex-direction: column;
   gap: 16px;
   min-width: 0;
+}
+/* The last card of a column takes up any height left over. */
+.stack > :last-child {
+  flex: 1;
+}
+.pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.stack--stats .stat-card {
+  border-radius: var(--radius-card);
+  background: var(--card);
+  box-shadow: var(--shadow-card);
+  padding: 20px;
 }
 
 .panel {
@@ -631,7 +652,7 @@ b {
 }
 .spark-num {
   font-family: var(--font-mono);
-  font-size: 30px;
+  font-size: clamp(22px, 2vw, 28px);
   font-weight: 700;
   line-height: 1.1;
   font-variant-numeric: tabular-nums;

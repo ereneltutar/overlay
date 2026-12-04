@@ -51,7 +51,7 @@ function renderDailyChart(daily, todayDate){
   }
 
   const recent = daily.slice(-30); // last 30 days with any activity
-  wrap.innerHTML = buildChartAndTable(recent, todayDate, 680, 220, 52);
+  wrap.innerHTML = buildChartAndTable(recent, todayDate, 680, 260, 52);
 }
 
 function buildChartAndTable(recent, todayDate, W, H, padL){
