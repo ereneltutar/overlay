@@ -1,6 +1,6 @@
 {
   "starting_bankroll": 1000.0,
-  "bankroll": 1137.07,
+  "bankroll": 1117.08,
   "bankroll_history": [
     {
       "date": "2026-10-26",
@@ -164,7 +164,7 @@
     },
     {
       "date": "2026-12-05",
-      "bankroll": 1137.07
+      "bankroll": 1117.08
     }
   ],
   "bets": [
@@ -5575,6 +5575,160 @@
       "edge_pct_at_placement": 5.44,
       "predicted_win_prob": 0.8818,
       "stake_usd": 19.99,
+      "status": "lost",
+      "resolved_at": "2026-12-05T11:20:28.901595+00:00",
+      "pnl_usd": -19.99,
+      "fact_check": null
+    },
+    {
+      "bet_id": "calibration:aus-wel-ade-2026-12-05:7268432",
+      "tag": "calibration",
+      "market_question": "Will Wellington Phoenix FC vs. Adelaide United FC end in a draw?",
+      "slug": "aus-wel-ade-2026-12-05",
+      "url": "https://polymarket.com/event/aus-wel-ade-2026-12-05",
+      "placed_at": "2026-12-05T11:20:28.901595+00:00",
+      "deadline": "2026-12-06T01:44:28.901595+00:00",
+      "market_ids": [
+        "7268432"
+      ],
+      "recommended_side": "NO",
+      "side_label": "No",
+      "entry_cost": 0.7691,
+      "edge_pct_at_placement": 7.05,
+      "predicted_win_prob": 0.8396,
+      "stake_usd": 21.66,
+      "status": "open",
+      "resolved_at": null,
+      "pnl_usd": null,
+      "fact_check": null
+    },
+    {
+      "bet_id": "calibration:cs2-fnc-big5-2026-12-05:7576855",
+      "tag": "calibration",
+      "market_question": "Map Handicap: FNC (-1.5) vs BIG (+1.5)",
+      "slug": "cs2-fnc-big5-2026-12-05",
+      "url": "https://polymarket.com/event/cs2-fnc-big5-2026-12-05",
+      "placed_at": "2026-12-05T11:20:28.901595+00:00",
+      "deadline": "2026-12-05T16:08:28.901595+00:00",
+      "market_ids": [
+        "7576855"
+      ],
+      "recommended_side": "NO",
+      "side_label": "BIG",
+      "entry_cost": 0.7691,
+      "edge_pct_at_placement": 7.05,
+      "predicted_win_prob": 0.8396,
+      "stake_usd": 21.12,
+      "status": "open",
+      "resolved_at": null,
+      "pnl_usd": null,
+      "fact_check": null
+    },
+    {
+      "bet_id": "calibration:bun-fre-hof-2026-12-05:7394392",
+      "tag": "calibration",
+      "market_question": "Will SC Freiburg win on 2026-12-05?",
+      "slug": "bun-fre-hof-2026-12-05",
+      "url": "https://polymarket.com/event/bun-fre-hof-2026-12-05",
+      "placed_at": "2026-12-05T11:20:28.901595+00:00",
+      "deadline": "2026-12-05T13:44:28.901595+00:00",
+      "market_ids": [
+        "7394392"
+      ],
+      "recommended_side": "NO",
+      "side_label": "No",
+      "entry_cost": 0.4724,
+      "edge_pct_at_placement": 9.47,
+      "predicted_win_prob": 0.5671,
+      "stake_usd": 20.59,
+      "status": "open",
+      "resolved_at": null,
+      "pnl_usd": null,
+      "fact_check": null
+    },
+    {
+      "bet_id": "calibration:efa-dov-lei-2026-12-05-more-markets:7238028",
+      "tag": "calibration",
+      "market_question": "Dover Athletic FC vs. Leicester City FC: O/U 3.5",
+      "slug": "efa-dov-lei-2026-12-05-more-markets",
+      "url": "https://polymarket.com/event/efa-dov-lei-2026-12-05-more-markets",
+      "placed_at": "2026-12-05T11:20:28.901595+00:00",
+      "deadline": "2026-12-05T16:08:28.901595+00:00",
+      "market_ids": [
+        "7238028"
+      ],
+      "recommended_side": "NO",
+      "side_label": "Under",
+      "entry_cost": 0.4825,
+      "edge_pct_at_placement": 8.46,
+      "predicted_win_prob": 0.5671,
+      "stake_usd": 20.07,
+      "status": "open",
+      "resolved_at": null,
+      "pnl_usd": null,
+      "fact_check": null
+    },
+    {
+      "bet_id": "calibration:bun-uni-hsv-2026-12-05-more-markets:7394978",
+      "tag": "calibration",
+      "market_question": "1. FC Union Berlin vs. Hamburger SV: O/U 2.5",
+      "slug": "bun-uni-hsv-2026-12-05-more-markets",
+      "url": "https://polymarket.com/event/bun-uni-hsv-2026-12-05-more-markets",
+      "placed_at": "2026-12-05T11:20:28.901595+00:00",
+      "deadline": "2026-12-05T13:44:28.901595+00:00",
+      "market_ids": [
+        "7394978"
+      ],
+      "recommended_side": "NO",
+      "side_label": "Under",
+      "entry_cost": 0.4825,
+      "edge_pct_at_placement": 8.46,
+      "predicted_win_prob": 0.5671,
+      "stake_usd": 19.57,
+      "status": "open",
+      "resolved_at": null,
+      "pnl_usd": null,
+      "fact_check": null
+    },
+    {
+      "bet_id": "calibration:ucl-fcb-mnc-2026-12-08:7431444",
+      "tag": "calibration",
+      "market_question": "Will FC Barcelona win on 2026-12-08?",
+      "slug": "ucl-fcb-mnc-2026-12-08",
+      "url": "https://polymarket.com/event/ucl-fcb-mnc-2026-12-08",
+      "placed_at": "2026-12-05T11:20:28.901595+00:00",
+      "deadline": "2026-12-08T20:56:28.901595+00:00",
+      "market_ids": [
+        "7431444"
+      ],
+      "recommended_side": "NO",
+      "side_label": "No",
+      "entry_cost": 0.4825,
+      "edge_pct_at_placement": 8.46,
+      "predicted_win_prob": 0.5671,
+      "stake_usd": 19.08,
+      "status": "open",
+      "resolved_at": null,
+      "pnl_usd": null,
+      "fact_check": null
+    },
+    {
+      "bet_id": "calibration:cfb-ind-ucla-2026-12-05:7465757",
+      "tag": "calibration",
+      "market_question": "Spread: Indiana (-13.5)",
+      "slug": "cfb-ind-ucla-2026-12-05",
+      "url": "https://polymarket.com/event/cfb-ind-ucla-2026-12-05",
+      "placed_at": "2026-12-05T11:20:28.901595+00:00",
+      "deadline": "2026-12-06T01:44:28.901595+00:00",
+      "market_ids": [
+        "7465757"
+      ],
+      "recommended_side": "NO",
+      "side_label": "UCLA",
+      "entry_cost": 0.4825,
+      "edge_pct_at_placement": 8.46,
+      "predicted_win_prob": 0.5671,
+      "stake_usd": 18.07,
       "status": "open",
       "resolved_at": null,
       "pnl_usd": null,
